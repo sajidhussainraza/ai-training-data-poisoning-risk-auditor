@@ -1,0 +1,25 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,data-pipeline-1,label_integrity_checked,Label integrity not checked,Flipped labels teach the model the attacker lesson.,Sample-audit labels and measure annotator agreement.,0.0,F,CRITICAL
+critical,data-pipeline-1,source_provenance_tracked,Dataset source provenance not tracked,Unknown-origin data carries unknown intent.,"Record source, licence and collector per dataset.",0.0,F,CRITICAL
+critical,data-pipeline-2,label_integrity_checked,Label integrity not checked,Flipped labels teach the model the attacker lesson.,Sample-audit labels and measure annotator agreement.,0.0,F,CRITICAL
+critical,data-pipeline-2,source_provenance_tracked,Dataset source provenance not tracked,Unknown-origin data carries unknown intent.,"Record source, licence and collector per dataset.",0.0,F,CRITICAL
+critical,data-pipeline-3,label_integrity_checked,Label integrity not checked,Flipped labels teach the model the attacker lesson.,Sample-audit labels and measure annotator agreement.,0.0,F,CRITICAL
+critical,data-pipeline-3,source_provenance_tracked,Dataset source provenance not tracked,Unknown-origin data carries unknown intent.,"Record source, licence and collector per dataset.",0.0,F,CRITICAL
+high,data-pipeline-1,anomaly_screening_applied,No poisoning anomaly screening,Backdoor triggers hide as statistical outliers.,Screen for trigger patterns and distribution anomalies.,0.0,F,CRITICAL
+high,data-pipeline-1,dataset_versioning,Datasets not versioned,Unversioned data makes poisoning impossible to roll back.,Version datasets with hashes per training run.,0.0,F,CRITICAL
+high,data-pipeline-1,deduplication_done,Deduplication not done,Duplicated poisoned samples outweigh clean data.,Deduplicate exact and near-duplicate records.,0.0,F,CRITICAL
+high,data-pipeline-2,anomaly_screening_applied,No poisoning anomaly screening,Backdoor triggers hide as statistical outliers.,Screen for trigger patterns and distribution anomalies.,0.0,F,CRITICAL
+high,data-pipeline-2,dataset_versioning,Datasets not versioned,Unversioned data makes poisoning impossible to roll back.,Version datasets with hashes per training run.,0.0,F,CRITICAL
+high,data-pipeline-2,deduplication_done,Deduplication not done,Duplicated poisoned samples outweigh clean data.,Deduplicate exact and near-duplicate records.,0.0,F,CRITICAL
+high,data-pipeline-3,anomaly_screening_applied,No poisoning anomaly screening,Backdoor triggers hide as statistical outliers.,Screen for trigger patterns and distribution anomalies.,0.0,F,CRITICAL
+high,data-pipeline-3,dataset_versioning,Datasets not versioned,Unversioned data makes poisoning impossible to roll back.,Version datasets with hashes per training run.,0.0,F,CRITICAL
+high,data-pipeline-3,deduplication_done,Deduplication not done,Duplicated poisoned samples outweigh clean data.,Deduplicate exact and near-duplicate records.,0.0,F,CRITICAL
+medium,data-pipeline-1,contributor_access_controlled,Contributor access uncontrolled,Open write access invites targeted poisoning.,Gate contributions with review and identity checks.,0.0,F,CRITICAL
+medium,data-pipeline-1,holdout_canary_tests,No canary or holdout tests,Backdoors pass accuracy tests and fail only on triggers.,Keep canary sets that probe known trigger families.,0.0,F,CRITICAL
+medium,data-pipeline-2,contributor_access_controlled,Contributor access uncontrolled,Open write access invites targeted poisoning.,Gate contributions with review and identity checks.,0.0,F,CRITICAL
+medium,data-pipeline-2,holdout_canary_tests,No canary or holdout tests,Backdoors pass accuracy tests and fail only on triggers.,Keep canary sets that probe known trigger families.,0.0,F,CRITICAL
+medium,data-pipeline-3,contributor_access_controlled,Contributor access uncontrolled,Open write access invites targeted poisoning.,Gate contributions with review and identity checks.,0.0,F,CRITICAL
+medium,data-pipeline-3,holdout_canary_tests,No canary or holdout tests,Backdoors pass accuracy tests and fail only on triggers.,Keep canary sets that probe known trigger families.,0.0,F,CRITICAL
+low,data-pipeline-1,lineage_to_model_recorded,Data-to-model lineage not recorded,Affected models cannot be found after a poisoning report.,Record which dataset version trained which model.,0.0,F,CRITICAL
+low,data-pipeline-2,lineage_to_model_recorded,Data-to-model lineage not recorded,Affected models cannot be found after a poisoning report.,Record which dataset version trained which model.,0.0,F,CRITICAL
+low,data-pipeline-3,lineage_to_model_recorded,Data-to-model lineage not recorded,Affected models cannot be found after a poisoning report.,Record which dataset version trained which model.,0.0,F,CRITICAL

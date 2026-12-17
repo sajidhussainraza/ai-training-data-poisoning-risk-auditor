@@ -1,0 +1,221 @@
+{
+  "tool": "ai-training-data-poisoning-risk-auditor",
+  "version": "1.0.0",
+  "title": "AI Training Data Poisoning Risk Auditor",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "data-pipeline-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "data-pipeline-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "data-pipeline-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "data-pipeline-1",
+      "id": "label_integrity_checked",
+      "title": "Label integrity not checked",
+      "detail": "Flipped labels teach the model the attacker lesson.",
+      "fix": "Sample-audit labels and measure annotator agreement."
+    },
+    {
+      "severity": "critical",
+      "subject": "data-pipeline-1",
+      "id": "source_provenance_tracked",
+      "title": "Dataset source provenance not tracked",
+      "detail": "Unknown-origin data carries unknown intent.",
+      "fix": "Record source, licence and collector per dataset."
+    },
+    {
+      "severity": "critical",
+      "subject": "data-pipeline-2",
+      "id": "label_integrity_checked",
+      "title": "Label integrity not checked",
+      "detail": "Flipped labels teach the model the attacker lesson.",
+      "fix": "Sample-audit labels and measure annotator agreement."
+    },
+    {
+      "severity": "critical",
+      "subject": "data-pipeline-2",
+      "id": "source_provenance_tracked",
+      "title": "Dataset source provenance not tracked",
+      "detail": "Unknown-origin data carries unknown intent.",
+      "fix": "Record source, licence and collector per dataset."
+    },
+    {
+      "severity": "critical",
+      "subject": "data-pipeline-3",
+      "id": "label_integrity_checked",
+      "title": "Label integrity not checked",
+      "detail": "Flipped labels teach the model the attacker lesson.",
+      "fix": "Sample-audit labels and measure annotator agreement."
+    },
+    {
+      "severity": "critical",
+      "subject": "data-pipeline-3",
+      "id": "source_provenance_tracked",
+      "title": "Dataset source provenance not tracked",
+      "detail": "Unknown-origin data carries unknown intent.",
+      "fix": "Record source, licence and collector per dataset."
+    },
+    {
+      "severity": "high",
+      "subject": "data-pipeline-1",
+      "id": "anomaly_screening_applied",
+      "title": "No poisoning anomaly screening",
+      "detail": "Backdoor triggers hide as statistical outliers.",
+      "fix": "Screen for trigger patterns and distribution anomalies."
+    },
+    {
+      "severity": "high",
+      "subject": "data-pipeline-1",
+      "id": "dataset_versioning",
+      "title": "Datasets not versioned",
+      "detail": "Unversioned data makes poisoning impossible to roll back.",
+      "fix": "Version datasets with hashes per training run."
+    },
+    {
+      "severity": "high",
+      "subject": "data-pipeline-1",
+      "id": "deduplication_done",
+      "title": "Deduplication not done",
+      "detail": "Duplicated poisoned samples outweigh clean data.",
+      "fix": "Deduplicate exact and near-duplicate records."
+    },
+    {
+      "severity": "high",
+      "subject": "data-pipeline-2",
+      "id": "anomaly_screening_applied",
+      "title": "No poisoning anomaly screening",
+      "detail": "Backdoor triggers hide as statistical outliers.",
+      "fix": "Screen for trigger patterns and distribution anomalies."
+    },
+    {
+      "severity": "high",
+      "subject": "data-pipeline-2",
+      "id": "dataset_versioning",
+      "title": "Datasets not versioned",
+      "detail": "Unversioned data makes poisoning impossible to roll back.",
+      "fix": "Version datasets with hashes per training run."
+    },
+    {
+      "severity": "high",
+      "subject": "data-pipeline-2",
+      "id": "deduplication_done",
+      "title": "Deduplication not done",
+      "detail": "Duplicated poisoned samples outweigh clean data.",
+      "fix": "Deduplicate exact and near-duplicate records."
+    },
+    {
+      "severity": "high",
+      "subject": "data-pipeline-3",
+      "id": "anomaly_screening_applied",
+      "title": "No poisoning anomaly screening",
+      "detail": "Backdoor triggers hide as statistical outliers.",
+      "fix": "Screen for trigger patterns and distribution anomalies."
+    },
+    {
+      "severity": "high",
+      "subject": "data-pipeline-3",
+      "id": "dataset_versioning",
+      "title": "Datasets not versioned",
+      "detail": "Unversioned data makes poisoning impossible to roll back.",
+      "fix": "Version datasets with hashes per training run."
+    },
+    {
+      "severity": "high",
+      "subject": "data-pipeline-3",
+      "id": "deduplication_done",
+      "title": "Deduplication not done",
+      "detail": "Duplicated poisoned samples outweigh clean data.",
+      "fix": "Deduplicate exact and near-duplicate records."
+    },
+    {
+      "severity": "medium",
+      "subject": "data-pipeline-1",
+      "id": "contributor_access_controlled",
+      "title": "Contributor access uncontrolled",
+      "detail": "Open write access invites targeted poisoning.",
+      "fix": "Gate contributions with review and identity checks."
+    },
+    {
+      "severity": "medium",
+      "subject": "data-pipeline-1",
+      "id": "holdout_canary_tests",
+      "title": "No canary or holdout tests",
+      "detail": "Backdoors pass accuracy tests and fail only on triggers.",
+      "fix": "Keep canary sets that probe known trigger families."
+    },
+    {
+      "severity": "medium",
+      "subject": "data-pipeline-2",
+      "id": "contributor_access_controlled",
+      "title": "Contributor access uncontrolled",
+      "detail": "Open write access invites targeted poisoning.",
+      "fix": "Gate contributions with review and identity checks."
+    },
+    {
+      "severity": "medium",
+      "subject": "data-pipeline-2",
+      "id": "holdout_canary_tests",
+      "title": "No canary or holdout tests",
+      "detail": "Backdoors pass accuracy tests and fail only on triggers.",
+      "fix": "Keep canary sets that probe known trigger families."
+    },
+    {
+      "severity": "medium",
+      "subject": "data-pipeline-3",
+      "id": "contributor_access_controlled",
+      "title": "Contributor access uncontrolled",
+      "detail": "Open write access invites targeted poisoning.",
+      "fix": "Gate contributions with review and identity checks."
+    },
+    {
+      "severity": "medium",
+      "subject": "data-pipeline-3",
+      "id": "holdout_canary_tests",
+      "title": "No canary or holdout tests",
+      "detail": "Backdoors pass accuracy tests and fail only on triggers.",
+      "fix": "Keep canary sets that probe known trigger families."
+    },
+    {
+      "severity": "low",
+      "subject": "data-pipeline-1",
+      "id": "lineage_to_model_recorded",
+      "title": "Data-to-model lineage not recorded",
+      "detail": "Affected models cannot be found after a poisoning report.",
+      "fix": "Record which dataset version trained which model."
+    },
+    {
+      "severity": "low",
+      "subject": "data-pipeline-2",
+      "id": "lineage_to_model_recorded",
+      "title": "Data-to-model lineage not recorded",
+      "detail": "Affected models cannot be found after a poisoning report.",
+      "fix": "Record which dataset version trained which model."
+    },
+    {
+      "severity": "low",
+      "subject": "data-pipeline-3",
+      "id": "lineage_to_model_recorded",
+      "title": "Data-to-model lineage not recorded",
+      "detail": "Affected models cannot be found after a poisoning report.",
+      "fix": "Record which dataset version trained which model."
+    }
+  ]
+}

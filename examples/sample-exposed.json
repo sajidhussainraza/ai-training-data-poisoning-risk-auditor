@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "data_pipelines": [
+    {
+      "id": "data-pipeline-1",
+      "criticality": "critical",
+      "source_provenance_tracked": false,
+      "label_integrity_checked": true,
+      "anomaly_screening_applied": false,
+      "deduplication_done": true,
+      "dataset_versioning": false,
+      "contributor_access_controlled": true,
+      "holdout_canary_tests": false,
+      "lineage_to_model_recorded": true
+    },
+    {
+      "id": "data-pipeline-2",
+      "criticality": "high",
+      "source_provenance_tracked": true,
+      "label_integrity_checked": false,
+      "anomaly_screening_applied": true,
+      "deduplication_done": false,
+      "dataset_versioning": true,
+      "contributor_access_controlled": false,
+      "holdout_canary_tests": true,
+      "lineage_to_model_recorded": false
+    },
+    {
+      "id": "data-pipeline-3",
+      "criticality": "medium",
+      "source_provenance_tracked": false,
+      "label_integrity_checked": true,
+      "anomaly_screening_applied": false,
+      "deduplication_done": true,
+      "dataset_versioning": false,
+      "contributor_access_controlled": true,
+      "holdout_canary_tests": false,
+      "lineage_to_model_recorded": true
+    }
+  ]
+}

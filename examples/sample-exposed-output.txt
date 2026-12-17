@@ -1,0 +1,50 @@
+AI Training Data Poisoning Risk Auditor
+=======================================
+Organization: Example Organization
+Score: 46.9/100  Grade: D  Verdict: UNGUARDED
+Items assessed: 3  Findings: 12
+
+Item scores:
+  - data-pipeline-1: 42.0/100 (critical)
+  - data-pipeline-2: 58.0/100 (high)
+  - data-pipeline-3: 42.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] data-pipeline-1: Dataset source provenance not tracked
+  Unknown-origin data carries unknown intent.
+  Fix: Record source, licence and collector per dataset.
+[CRITICAL] data-pipeline-2: Label integrity not checked
+  Flipped labels teach the model the attacker lesson.
+  Fix: Sample-audit labels and measure annotator agreement.
+[CRITICAL] data-pipeline-3: Dataset source provenance not tracked
+  Unknown-origin data carries unknown intent.
+  Fix: Record source, licence and collector per dataset.
+[HIGH] data-pipeline-1: No poisoning anomaly screening
+  Backdoor triggers hide as statistical outliers.
+  Fix: Screen for trigger patterns and distribution anomalies.
+[HIGH] data-pipeline-1: Datasets not versioned
+  Unversioned data makes poisoning impossible to roll back.
+  Fix: Version datasets with hashes per training run.
+[HIGH] data-pipeline-2: Deduplication not done
+  Duplicated poisoned samples outweigh clean data.
+  Fix: Deduplicate exact and near-duplicate records.
+[HIGH] data-pipeline-3: No poisoning anomaly screening
+  Backdoor triggers hide as statistical outliers.
+  Fix: Screen for trigger patterns and distribution anomalies.
+[HIGH] data-pipeline-3: Datasets not versioned
+  Unversioned data makes poisoning impossible to roll back.
+  Fix: Version datasets with hashes per training run.
+[MEDIUM] data-pipeline-1: No canary or holdout tests
+  Backdoors pass accuracy tests and fail only on triggers.
+  Fix: Keep canary sets that probe known trigger families.
+[MEDIUM] data-pipeline-2: Contributor access uncontrolled
+  Open write access invites targeted poisoning.
+  Fix: Gate contributions with review and identity checks.
+[MEDIUM] data-pipeline-3: No canary or holdout tests
+  Backdoors pass accuracy tests and fail only on triggers.
+  Fix: Keep canary sets that probe known trigger families.
+[LOW] data-pipeline-2: Data-to-model lineage not recorded
+  Affected models cannot be found after a poisoning report.
+  Fix: Record which dataset version trained which model.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.
